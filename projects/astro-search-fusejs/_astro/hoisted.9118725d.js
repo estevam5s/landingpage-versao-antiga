@@ -1,0 +1,1 @@
+import{p as a}from"./purify.es.0c4e1f83.js";const e=document.querySelector("form");e?.addEventListener("submit",n=>{n.preventDefault();const o=new FormData(e),t=a.sanitize(o.get("search")?.toString());if(!t||t.length===0)return;const r=new URL("/projects/astro-search-fusejs/search",window.location.origin);r.searchParams.set("q",t),window.location.assign(r.toString())});

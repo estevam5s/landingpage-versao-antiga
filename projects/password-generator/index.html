@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Generator App</title>
+  <script src="index.eb78bf87.js" type="module"></script>
+  <link rel="stylesheet" href="index.7afa0066.css">
+</head>
+
+<body class="bg-center bg-cover content-center grid h-screen place-items-center text-center"
+  style="background-image:url(pw-bkg.ae1cee2d.jpg);">
+  <main class="accent-yellow-400 backdrop-blur-lg bg-zinc-800/30 gap-4 grid md:p-10 p-6 rounded-lg text-zinc-100">
+    <h1 class="font-bold text-4xl">Password Generator App</h1>
+    <div> <input type="text" class="bg-zinc-50 cursor-copy p-2 rounded-sm text-lg text-zinc-800 w-full" id="password"
+        readonly> <meter id="strength" class="w-full" min="0" max="100" low="30" high="75" optimum="100"></meter> </div>
+    <div class="border-t-2 flex gap-3 items-center justify-between pt-3"> <label for="length">Characters</label> <input
+        type="range" min="8" max="30" value="15" name="length" id="length" class="bg-zinc-50 flex-1">
+      <p class="bg-zinc-50 grid h-8 place-items-center text-zinc-800 w-8"><span id="lengthText"
+          class="cursor-default">15</span></p>
+    </div>
+    <div class="border-t-2 flex gap-3 items-center justify-between pt-3"> <label for="includeNumbers">Include
+        Numbers</label> <input type="checkbox" name="includeNumbers" id="includeNumbers"
+        class="bg-zinc-50 cursor-pointer h-8 w-8"> </div>
+    <div class="border-t-2 flex gap-3 items-center justify-between pt-3"> <label for="includeSymbols">Include
+        Symbols</label> <input type="checkbox" name="includeSymbols" id="includeSymbols"
+        class="bg-zinc-50 cursor-pointer h-8 w-8"> </div> <button id="generate"
+      class="bg-yellow-500 font-bold hover:bg-yellow-50 px-3 py-2 rounded-sm text-zinc-800 transition-colors">Generate
+      Password</button>
+  </main>
+</body>
+<script src="../../js/projectInfo.js" type="module"></script>
+
+</html>
